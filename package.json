@@ -1,5 +1,5 @@
 {
-  "name": "mtasa-docs-mcp",
+  "name": "@iflow-mcp/luminaire1337-mtasa-docs-mcp",
   "mcpName": "io.github.Luminaire1337/mtasa-docs-mcp",
   "version": "1.0.3",
   "description": "MCP server for MTA:SA documentation with intelligent search and caching",
@@ -25,7 +25,7 @@
     "sqlite"
   ],
   "bin": {
-    "mtasa-docs-mcp": "./build/index.js"
+    "iflow-mcp_luminaire1337-mtasa-docs-mcp": "./build/index.js"
   },
   "scripts": {
     "prepack": "node scripts/build.mjs",
